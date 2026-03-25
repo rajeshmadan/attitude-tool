@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link rel="icon" type="image/x-icon" href="data:image/x-icon;base64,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">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Attitude Tool</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: system-ui, -apple-system, sans-serif; background: #f9f9f7; color: #1a1a1a; min-height: 100vh; display: flex; justify-content: center; padding: 40px 20px 60px; }
+  .wrap { width: 100%; max-width: 540px; }
+  h1 { font-size: 24px; font-weight: 600; margin-bottom: 4px; }
+  .sub { font-size: 14px; color: #666; margin-bottom: 1.25rem; line-height: 1.6; }
+  textarea { width: 100%; min-height: 72px; padding: 10px 12px; font-size: 15px; border-radius: 8px; border: 1px solid #ddd; background: #fff; color: #1a1a1a; resize: none; outline: none; line-height: 1.5; font-family: inherit; }
+  textarea:focus { border-color: #999; }
+  textarea::placeholder { color: #aaa; }
+  button { cursor: pointer; border-radius: 8px; font-size: 14px; font-weight: 500; transition: all 0.15s; font-family: inherit; }
+  .btn-primary { width: 100%; padding: 10px; background: #1a1a1a; color: #fff; border: none; margin-top: 10px; }
+  .btn-primary:hover { background: #333; }
+  .card { background: #fff; border: 1px solid #eee; border-radius: 12px; padding: 14px 16px; margin-bottom: 10px; cursor: pointer; transition: border-color 0.15s, background 0.15s; }
+  .card:hover { border-color: #ccc; background: #fafafa; }
+  .card.selected { border-color: #1a1a1a; background: #fafafa; }
+  .card-row { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+  .card-name { font-size: 15px; font-weight: 600; color: #1a1a1a; margin-bottom: 4px; }
+  .card-desc { font-size: 13px; color: #555; line-height: 1.55; }
+  .dot { width: 18px; height: 18px; border-radius: 50%; border: 1px solid #ccc; flex-shrink: 0; margin-top: 2px; display: flex; align-items: center; justify-content: center; font-size: 10px; color: transparent; }
+  .card.selected .dot { background: #1a1a1a; border-color: #1a1a1a; color: #fff; }
+  .row-space { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
+  .sec-label { font-size: 12px; font-weight: 600; color: #888; letter-spacing: 0.06em; text-transform: uppercase; }
+  .btn-more { padding: 5px 14px; background: transparent; border: 1px solid #ddd; color: #666; font-size: 13px; font-weight: 400; }
+  .btn-more:hover { background: #f5f5f5; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
+  .chip { font-size: 13px; padding: 4px 12px; background: #f0f0f0; border: 1px solid #ddd; border-radius: 99px; color: #1a1a1a; }
+  .reset { font-size: 12px; color: #aaa; background: none; border: none; text-decoration: underline; padding: 4px 0; cursor: pointer; }
+  .reset:hover { color: #666; }
+  .divider { height: 1px; background: #eee; margin-bottom: 1.25rem; }
+  .att-section { display: none; margin-top: 1.5rem; }
+  .saved-section { display: none; margin-top: 1rem; }
+  .saved-label { font-size: 12px; font-weight: 600; color: #888; letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 10px; }
+</style>
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAEH0lEQVR4nO3dQW7bQBBEUSvIaaT7H8X3yYKAYpguD0WRnKru/5aOoQzpP01RMuTb/X7/AH7yZ/YC4Is4IBEHJOKARByQiAMScUAiDkjEAYk4IBEHJOKARByQiAMScUAiDkjEAYk4IBEHJOKARByQiAMScUAiDkjEAYk4IBEHJOKARByQiAMScUAiDkjEAYk4IBEHpO5xfH5+7v7X8v7OXsB8SwGPx2P9xeZunT9NcF3A4/H48YtXrchL98vKNwyMr/rGsb2DtsX0jQNDTeN4dRj0HB5N48AWHePYNwYaDo+OcWAj4oDULo53rg7drizt4sB2veJ4f+u3Gh694sBLGsWxZdNveY+tz/BoFAdeRRz/LWOj7Rv0a13iOPZa0OTK0iWOoa8Dg+GxaBHHGRu9w/BoEcfQelQwPD46xHHeFi8/POrHgd2Kx/HOC1+8IFY8Dryjexy/j4fmT0srx3HNzC98Zakcx9CWwdB5eJSN48oNXXV4lI0D76sZx1G/urH9O0sOj5px4BAF4zh2bGz//nrDo2AcOErHOPbdnTa8p60Wx9zZXuzKUi2OoXcGQLfhUSoOh43rsIajlIoDx6oTxxl3sPseoczwqBMHDlckjmvGxvbHqTE8isSBM3SJ49i70Cb3tBXi8Jzhnqt6SYU4hs7Y6B2GR3wczhvUeW1bxMeB82THceUd7L5Hjh4e2XHgVMXjOPtpY+2npcFxpEzslHWuBccxdM22Ljw8UuPI2o5Zq31KjWPoyg1ddXhExpG4ERPXHBkHrpEXx9wXvt75H+OGR14cuEzNP1cet0c9hU2O9J961vrD4sCVkuLI2nZK0FEkxYGLxcQRtOGGUo4lJg5cLyOOlK22XcQRZcSBKYgD0u1+v89ew4DnmylDocv+qsLk8DzFnqt6iXscEU/cdjM/Ovc4MJF1HOmX7fRf8rCOA3P5xpE+NhbRw8M3DkwXHIf/2FikrHPNNA7bSXsSz+M1jWMoaztmrfbJMQ7PbXQ2w6N2jAMm7OKocQe7lnhPaxcHfOTFkTg2FnEr94rDba5ez+oMeMUxFLf5vslav1EcVptmIp/zYBTHUNa2U4KOwiUOn+3iwORsuMQBQxZxVH3hS0l5QcwiDnjKiKPS2FhEHNH8OBzmp6fpZ2Z+HEMRm2wH/+OaHMf0zWFu7vkJmByYZWYc3e5g18zvaZkckKbFwdhYOA8PJgekyR/e8sue6DA2njzPw+TPPn8eOfe03zjsDa+PfXom4nBqLmZ47F5/NWE5L22niE8WC6/JASvcrUAiDkjEAYk4IBEHJOKARByQiAMScUAiDkjEAYk4IBEHJOKARByQiAMScUAiDkjEAYk4IBEHJOKARByQiAMScUAiDkjEAYk4IBEHJOKARByQiAMScUAiDkjEAYk4IP0D+HcrWC79fecAAAAASUVORK5CYII=">
+</head>
+<body>
+<div class="wrap">
+  <h1>The Attitude Tool</h1>
+  <p class="sub">Describe what's stressing you. Explore attitudes until one feels right.</p>
+
+  <textarea id="inp" placeholder="e.g. I'm always short of money and it's weighing on me…"></textarea>
+  <button class="btn-primary" onclick="generate()">Show me attitudes</button>
+
+  <div class="att-section" id="attSection">
+    <div class="row-space">
+      <span class="sec-label" id="catLabel">Attitudes to try</span>
+      <button class="btn-more" onclick="showMore()">+ More</button>
+    </div>
+    <div id="attList"></div>
+  </div>
+
+  <div class="saved-section" id="savedSection">
+    <div class="divider"></div>
+    <div class="saved-label">Attitudes you've chosen</div>
+    <div class="chips" id="chips"></div>
+    <button class="reset" onclick="resetAll()">Start over</button>
+  </div>
+</div>
+
+<script>
+const CATEGORIES = {
+  money: {
+    label: "Money & financial stress",
+    keywords: ["money","cash","broke","debt","afford","financial","bills","salary","income","savings","expensive","cost","rent","loan","poor","wealth","budget","short"],
+    attitudes: [
+      { name: "Separating worth from wallet", desc: "Your value as a person has nothing to do with your bank balance. This is a circumstance you're in, not a verdict on who you are." },
+      { name: "Scarcity as a teacher", desc: "Financial pressure, as uncomfortable as it is, sharpens what truly matters. What is this situation revealing about your real priorities?" },
+      { name: "One financial decision at a time", desc: "You don't need to solve everything at once. What is one small, honest financial step you could take today?" },
+      { name: "This is a season, not a sentence", desc: "Financial difficulty is temporary. Many people have moved through periods like this — and so can you." },
+      { name: "Curiosity about my money patterns", desc: "What beliefs about money did you grow up with? Some of them may be running the show without your permission." },
+      { name: "Creativity over scarcity", desc: "Constraints can unlock resourcefulness you didn't know you had. What solutions haven't you considered yet?" },
+      { name: "Focusing only on what I control", desc: "Some financial factors are outside your hands right now. Where do you genuinely have influence, however small?" },
+      { name: "Enough for today", desc: "Right now, in this moment, do you have what you need to get through today? Start there." },
+    ]
+  },
+  work: {
+    label: "Work & career pressure",
+    keywords: ["deadline","boss","job","work","project","meeting","colleague","fired","promotion","career","office","manager","task","overwhelmed","pressure","performance","client","presentation","resign","burnout"],
+    attitudes: [
+      { name: "One step at a time", desc: "Release the whole mountain. Your only job right now is to find the very next small action you can take." },
+      { name: "Done is better than perfect", desc: "A complete, honest effort is almost always more valuable than a perfect result that never arrives. Give yourself permission." },
+      { name: "This deadline will pass", desc: "The urgency feels permanent, but it isn't. In a week this pressure will have moved on — and so will you." },
+      { name: "I've handled hard things before", desc: "Look back at your work history. You have navigated difficult situations before. That capability hasn't left you." },
+      { name: "Pressure as proof of capability", desc: "You're only given challenging things because someone believes you can handle them — including, often, yourself." },
+      { name: "Asking for help is strength", desc: "You don't have to carry this alone. Who could support you right now, and can you let that support in?" },
+      { name: "Separating effort from outcome", desc: "Your job is to bring your best effort — not to control how things land. Focus on the input, release the result." },
+      { name: "Zoom out", desc: "In a year, how significant will this moment be? From that wider view, what actually matters most right now?" },
+    ]
+  },
+  relationships: {
+    label: "Relationships & people",
+    keywords: ["friend","partner","spouse","family","parent","child","fight","argument","lonely","breakup","divorce","relationship","trust","hurt","angry","conflict","love","miss","rejection","ignored"],
+    attitudes: [
+      { name: "Compassion for both of us", desc: "Most conflict comes from two people both doing their best with what they have. Can you hold space for both your pain and theirs?" },
+      { name: "I can only control myself", desc: "You cannot change another person's behaviour — only your own response to it. Where is your real point of influence?" },
+      { name: "This is information, not failure", desc: "Relationship difficulties reveal something real — about needs, values, or patterns. What is this trying to tell you?" },
+      { name: "Giving it time", desc: "Not everything needs to be resolved today. Sometimes the most powerful thing is to pause and let things settle." },
+      { name: "My feelings are valid", desc: "You don't need to justify how you feel or make it smaller. Naming it honestly is itself a form of care." },
+      { name: "Curiosity over judgment", desc: "What might be driving the other person's behaviour that you haven't fully considered? Understanding isn't the same as agreeing." },
+      { name: "Choosing my response", desc: "Between what happens and how you react, there is a space. In that space is your freedom. What response do you want to choose?" },
+      { name: "Connection over being right", desc: "What matters more — winning this moment, or preserving what you value in this relationship?" },
+    ]
+  },
+  health: {
+    label: "Health & body",
+    keywords: ["sick","ill","pain","doctor","hospital","diagnosis","health","tired","exhausted","sleep","anxious","anxiety","depression","mental","body","weight","injury","chronic","medicine","treatment"],
+    attitudes: [
+      { name: "My body is doing its best", desc: "Even when it's struggling, your body is working hard on your behalf. Can you meet it with some gratitude rather than frustration?" },
+      { name: "Rest is not giving up", desc: "Slowing down is often the most productive thing you can do. Recovery is not weakness — it is necessary." },
+      { name: "One day at a time", desc: "You don't need to manage this illness or difficulty for the rest of your life today. Just today." },
+      { name: "Seeking help is wisdom", desc: "Reaching out to a doctor, therapist, or trusted person isn't a sign of failure. It's how people get better." },
+      { name: "Separating identity from condition", desc: "What you are experiencing is not who you are. Your condition is something you have — not something you are." },
+      { name: "Small kindnesses to myself", desc: "What is one genuinely kind thing you could do for your body or mind today, however small?" },
+      { name: "This is hard — and I'm still here", desc: "The fact that you're still showing up, still trying, still seeking — that counts for a great deal." },
+      { name: "Uncertainty as part of life", desc: "Not knowing how things will unfold is uncomfortable, but it is also the human condition. You are not alone in this." },
+    ]
+  },
+  uncertainty: {
+    label: "Uncertainty & change",
+    keywords: ["uncertain","don't know","future","change","transition","decision","confused","lost","direction","purpose","scared","fear","risk","unknown","waiting","choice","stuck","clarity"],
+    attitudes: [
+      { name: "Not knowing is okay", desc: "Uncertainty feels like something has gone wrong — but it's a natural part of any meaningful transition. You don't need to have it figured out yet." },
+      { name: "Trust in the process", desc: "Things that feel unclear often become clearer with time and action. You don't need to see the whole path — just the next step." },
+      { name: "Openness to surprise", desc: "Some of the best outcomes arrive through paths we didn't plan. Can you stay open to where this might lead?" },
+      { name: "Sitting with discomfort", desc: "The urge to resolve uncertainty quickly often leads to poor decisions. What if you allowed yourself to simply sit with it a little longer?" },
+      { name: "Values as a compass", desc: "When the way forward is unclear, return to what you care about most. Your values can guide you even when circumstances can't." },
+      { name: "I've navigated change before", desc: "Think back to other uncertain periods in your life. You have a track record of finding your way through." },
+      { name: "This is growth in disguise", desc: "The most significant transitions in life feel most disorienting in the middle. That discomfort often means something real is shifting." },
+      { name: "What I can do today", desc: "Release the pressure to solve the whole future. What is one honest, grounded thing you can do right now?" },
+    ]
+  },
+  performance: {
+    label: "Self-doubt & performance",
+    keywords: ["failure","fail","mistake","wrong","stupid","not good enough","imposter","confidence","self-doubt","embarrassed","shame","judge","criticize","comparing","inadequate","disappoint","regret","exam","test","interview"],
+    attitudes: [
+      { name: "Nothing to prove", desc: "You don't need to earn your place or demonstrate your worth here. You are allowed to simply show up as you are." },
+      { name: "Everyone feels this way", desc: "The experience of self-doubt and imposter feelings is nearly universal, especially among capable people. You are not uniquely inadequate." },
+      { name: "Mistakes are data", desc: "A mistake is not evidence that you are a failure — it is information about what to adjust. All learning looks like this." },
+      { name: "Effort over outcome", desc: "You cannot always control how things go, but you can control the quality of your effort. That is the part that truly belongs to you." },
+      { name: "Compassion for the learner", desc: "You are in the process of developing — not a finished product being judged. Extend yourself the patience you'd give a student you cared about." },
+      { name: "The critic is not the truth", desc: "The voice telling you that you're not good enough is Self 1 — the anxious mind. It is loud, but it is not accurate." },
+      { name: "Courage, not confidence", desc: "You don't need to feel confident to act well. Courage means moving forward even in the presence of doubt." },
+      { name: "One honest attempt", desc: "You only need to make one genuine effort — not a perfect one. Show up, try honestly, and let that be enough." },
+    ]
+  },
+  general: {
+    label: "General stress",
+    keywords: [],
+    attitudes: [
+      { name: "This will pass", desc: "Every difficult moment is temporary. You won't feel this way forever — this too shall move through." },
+      { name: "One step at a time", desc: "Release the whole mountain. Your only job right now is to find the very next small action." },
+      { name: "Curiosity over dread", desc: "What if you approached this situation with interest rather than fear? What might you discover?" },
+      { name: "Compassion for yourself", desc: "You are doing your best under difficult circumstances. Treat yourself with the kindness you'd offer a good friend." },
+      { name: "Trust in yourself", desc: "You have navigated hard things before. That capability hasn't left you." },
+      { name: "Acceptance of what is", desc: "Acknowledge what is, without fighting reality. From this ground, what becomes possible?" },
+      { name: "Choosing my response", desc: "Between what happens and how you react is a space. In that space is your freedom." },
+      { name: "Letting go of control", desc: "Some things are outside your hands. Focus your energy where you genuinely have influence." },
+    ]
+  }
+};
+
+let selected = [], pool = [], shownNames = [], currentCat = null;
+
+function detectCategory(text) {
+  const lower = text.toLowerCase();
+  let best = null, bestScore = 0;
+  for (const [key, cat] of Object.entries(CATEGORIES)) {
+    if (key === 'general') continue;
+    const score = cat.keywords.filter(k => lower.includes(k)).length;
+    if (score > bestScore) { bestScore = score; best = key; }
+  }
+  return bestScore > 0 ? best : 'general';
+}
+
+function generate() {
+  const v = document.getElementById('inp').value.trim();
+  if (!v) { document.getElementById('inp').focus(); return; }
+  selected = []; shownNames = [];
+  document.getElementById('attList').innerHTML = '';
+  document.getElementById('savedSection').style.display = 'none';
+  const catKey = detectCategory(v);
+  currentCat = catKey;
+  const cat = CATEGORIES[catKey];
+  document.getElementById('catLabel').textContent = cat.label;
+  pool = [...cat.attitudes].sort(() => Math.random() - 0.5);
+  const first = pool.splice(0, 4);
+  document.getElementById('attSection').style.display = 'block';
+  renderCards(first);
+}
+
+function showMore() {
+  if (!pool.length) {
+    pool = [...CATEGORIES[currentCat].attitudes]
+      .filter(a => !shownNames.includes(a.name))
+      .sort(() => Math.random() - 0.5);
+  }
+  if (!pool.length) return;
+  renderCards(pool.splice(0, 4));
+}
+
+function renderCards(attitudes) {
+  const list = document.getElementById('attList');
+  attitudes.forEach(att => {
+    if (shownNames.includes(att.name)) return;
+    shownNames.push(att.name);
+    const d = document.createElement('div');
+    d.className = 'card' + (selected.find(s => s.name === att.name) ? ' selected' : '');
+    d.innerHTML = `<div class="card-row"><div><div class="card-name">${att.name}</div><div class="card-desc">${att.desc}</div></div><div class="dot">&#10003;</div></div>`;
+    d.onclick = () => toggle(d, att);
+    list.appendChild(d);
+  });
+}
+
+function toggle(card, att) {
+  if (card.classList.contains('selected')) {
+    card.classList.remove('selected');
+    selected = selected.filter(s => s.name !== att.name);
+  } else {
+    card.classList.add('selected');
+    selected.push(att);
+  }
+  updateSaved();
+}
+
+function updateSaved() {
+  const sec = document.getElementById('savedSection');
+  if (!selected.length) { sec.style.display = 'none'; return; }
+  sec.style.display = 'block';
+  document.getElementById('chips').innerHTML = selected.map(a => `<span class="chip">${a.name}</span>`).join('');
+}
+
+function resetAll() {
+  document.getElementById('inp').value = '';
+  document.getElementById('attSection').style.display = 'none';
+  document.getElementById('savedSection').style.display = 'none';
+  document.getElementById('attList').innerHTML = '';
+  selected = []; pool = []; shownNames = []; currentCat = null;
+  document.getElementById('inp').focus();
+}
+
+document.getElementById('inp').addEventListener('keydown', e => {
+  if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); generate(); }
+});
+</script>
+</body>
+</html>
